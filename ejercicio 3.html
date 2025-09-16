@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 3 - Etapas de la vida</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    button { padding: 8px 12px; cursor: pointer; }
+    .resultado { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 3: Etapas de la vida</h1>
+  <input type="number" id="edad" placeholder="Ingrese su edad">
+  <button onclick="etapa()">Verificar</button>
+  <div class="resultado" id="resultado"></div>
+
+  <script>
+    function etapa() {
+      let edad = document.getElementById("edad").value;
+      let salida = document.getElementById("resultado");
+
+      if (edad === "") {
+        salida.innerHTML = "Por favor ingrese la edad.";
+        return;
+      }
+
+      edad = parseInt(edad);
+      let etapa = "";
+
+      if (edad >= 0 && edad <= 5) etapa = "Primera infancia";
+      else if (edad >= 6 && edad <= 11) etapa = "Infancia";
+      else if (edad >= 12 && edad <= 18) etapa = "Adolescencia";
+      else if (edad >= 19 && edad <= 26) etapa = "Juventud";
+      else if (edad >= 27 && edad <= 59) etapa = "Adultez";
+      else if (edad >= 60) etapa = "Vejez";
+      else etapa = "Edad no válida";
+
+      salida.innerHTML = "La persona se encuentra en la etapa: <b>" + etapa + "</b>";
+    }
+  </script>
+</body>
+</html>

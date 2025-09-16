@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 2 - Números de 5 en 5</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    button { padding: 8px 12px; cursor: pointer; }
+    .resultado { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 2: Números del 1 al 100 de 5 en 5</h1>
+  <button onclick="mostrar()">Mostrar</button>
+  <div class="resultado" id="resultado"></div>
+
+  <script>
+    function mostrar() {
+      let salida = "";
+      for (let i = 1; i <= 100; i += 5) {
+        salida += i + " ";
+      }
+      document.getElementById("resultado").innerHTML = salida;
+    }
+  </script>
+</body>
+</html>

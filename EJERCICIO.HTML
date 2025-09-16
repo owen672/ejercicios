@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 1 - Par o Impar</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    button { padding: 8px 12px; cursor: pointer; }
+    .resultado { margin-top: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Ejercicio 1: Número Par o Impar</h1>
+  <input type="number" id="numero" placeholder="Ingrese un número">
+  <button onclick="verificar()">Verificar</button>
+  <div class="resultado" id="resultado"></div>
+
+  <script>
+    function verificar() {
+      let num = document.getElementById("numero").value;
+      let salida = document.getElementById("resultado");
+
+      if (num === "") {
+        salida.innerHTML = "Por favor ingrese un número.";
+        return;
+      }
+
+      num = parseInt(num);
+      if (num % 2 === 0) {
+        salida.innerHTML = "El número " + num + " es PAR.";
+      } else {
+        salida.innerHTML = "El número " + num + " es IMPAR.";
+      }
+    }
+  </script>
+</body>
+</html>
